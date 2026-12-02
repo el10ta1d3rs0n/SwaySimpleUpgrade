@@ -1,0 +1,99 @@
+"$schema" = 'https://starship.rs'
+
+palette = "stealth_dark"
+add_newline = true
+
+# Sharp two-line layout
+format = """
+[┌─](bold border)\
+$username\
+$hostname\
+$directory\
+$git_branch\
+$git_state\
+$git_status\
+$jj_bookmark\
+$jj_status\
+$python\
+$cmd_duration\
+$line_break\
+[└─](bold border)$character"""
+
+# True Dark / Stealth Monochrome Palette (No bright blues)
+[palettes.stealth_dark]
+border = "#3b3f4c"      # Deep charcoal gray for sharp lines
+dim = "#63687a"         # Dark slate gray for secondary info (git/python)
+mid = "#9499ab"         # Muted steel gray for username
+bright = "#c8ccd4"      # Soft silver-white for active folder & prompt arrow
+warn = "#b5895a"        # Muted dark amber for command duration
+err = "#a6545e"         # Deep muted crimson for errors & root
+
+[username]
+show_always = true
+style_user = "bold mid"
+style_root = "bold err"
+format = "[ $user ]($style)"
+
+[hostname]
+ssh_only = true
+style = "dimmed dim"
+format = "[@$hostname ]($style)"
+
+[directory]
+style = "bold bright"
+format = "[ $path]($style)[$read_only]($read_only_style) "
+truncation_length = 3
+truncate_to_repo = true
+
+[character]
+success_symbol = "[❯](bold bright)"
+error_symbol = "[❯](bold err)"
+vimcmd_symbol = "[❮](bold mid)"
+
+[git_branch]
+format = "[ $branch]($style) "
+style = "dim"
+
+[git_status]
+format = "[[(*$conflicted$untracked$modified$staged$renamed$deleted)](mid) ($ahead_behind$stashed)]($style)"
+style = "dim"
+conflicted = "​"
+untracked = "​"
+modified = "​"
+staged = "​"
+renamed = "​"
+deleted = "​"
+stashed = "≡"
+
+[git_state]
+format = '\([$state( $progress_current/$progress_total)]($style)\) '
+style = "dim"
+
+[cmd_duration]
+format = "[   $duration]($style) "
+style = "warn"
+
+[jj_bookmark]
+format = "[$bookmark(@$remote)$diverged( \\(+$overflow_count others\\))]($style) "
+style = "dim"
+
+[jj_status]
+format = "[[(*$all)](mid)]($style)"
+style = "dim"
+conflicted = "​"
+description_empty = ""
+description_present = ""
+hidden = "​"
+immutable = "​"
+added = "​"
+copied = ""
+deleted = "​"
+modified = "​"
+renamed = "​"
+
+[python]
+format = "[$virtualenv]($style) "
+style = "dim"
+detect_extensions = []
+detect_files = []
+

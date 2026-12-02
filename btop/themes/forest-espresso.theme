@@ -1,0 +1,92 @@
+# Forest Espresso theme for btop (matches Fuzzel / Neovim / wlogout)
+
+# Main background, empty for terminal default, need to be empty if you want transparent background
+theme[main_bg]="#1c1a17"
+
+# Main text color
+theme[main_fg]="#edeae2"
+
+# Title color for boxes
+theme[title]="#ffffff"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#ffffff"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#35312b"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#ffffff"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#6b665c"
+
+# Color of text appearing on top of graphs, i.e uptime and current network graph scaling
+theme[graph_text]="#edeae2"
+
+# Background color of the percentage meters
+theme[meter_bg]="#2b2722"
+
+# Misc colors for processes box including mini cpu graphs, details memory graph and details status text
+theme[proc_misc]="#a39e90"
+
+# Cpu box outline color
+theme[cpu_box]="#8a8578"
+
+# Memory/disks box outline color
+theme[mem_box]="#8a8578"
+
+# Net up/down box outline color
+theme[net_box]="#8a8578"
+
+# Processes box outline color
+theme[proc_box]="#8a8578"
+
+# Box divider line and small boxes line color
+theme[div_line]="#524d44"
+
+# Temperature graph colors (Sage green -> Warm amber -> Terracotta red)
+theme[temp_start]="#7a8c74"
+theme[temp_mid]="#c29b61"
+theme[temp_end]="#b85d43"
+
+# CPU graph colors (Muted moss -> Warm sand -> Bright parchment)
+theme[cpu_start]="#7a8c74"
+theme[cpu_mid]="#b8a88a"
+theme[cpu_end]="#edeae2"
+
+# Mem/Disk free meter (Deep moss green)
+theme[free_start]="#52614e"
+theme[free_mid]="#6b7d66"
+theme[free_end]="#889c82"
+
+# Mem/Disk cached meter (Warm stone/taupe)
+theme[cached_start]="#6e685c"
+theme[cached_mid]="#8a8578"
+theme[cached_end]="#aba596"
+
+# Mem/Disk available meter (Soft sage)
+theme[available_start]="#63705e"
+theme[available_mid]="#7d8c77"
+theme[available_end]="#9aab93"
+
+# Mem/Disk used meter (Warm amber -> Clay)
+theme[used_start]="#9c8259"
+theme[used_mid]="#b8935c"
+theme[used_end]="#c97a57"
+
+# Download graph colors (Sage -> Moss -> Parchment)
+theme[download_start]="#667860"
+theme[download_mid]="#8ca185"
+theme[download_end]="#edeae2"
+
+# Upload graph colors (Warm bark -> Amber -> Terracotta)
+theme[upload_start]="#806d54"
+theme[upload_mid]="#b08e63"
+theme[upload_end]="#d18466"
+
+# Process box color gradient for threads, mem and cpu usage
+theme[process_start]="#8a8578"
+theme[process_mid]="#c4bfb3"
+theme[process_end]="#ffffff"
+
