@@ -62,7 +62,7 @@ copy_file() {
 # Application configs
 # ---------------------------------------------------------------------------
 info "Copying application configs"
-for name in btop fastfetch foot fuzzel mpv sway wiremix wlogout yazi; do
+for name in btop fastfetch foot fuzzel mpv sway wiremix wlogout yazi swaylock; do
   [[ -d "$ROOT/$name" ]] || continue
   backup "$CFG/$name"
   copy_tree "$ROOT/$name" "$CFG/$name"

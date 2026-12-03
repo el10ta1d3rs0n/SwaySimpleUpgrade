@@ -1,0 +1,44 @@
+# --- General Options ---
+daemonize
+show-failed-attempts
+ignore-empty-password
+
+# --- Solid Background ---
+color=141816
+
+# --- Font (System Default) ---
+font=monospace
+font-size=16
+
+# --- Medium Size Indicator & Controlled Thickness ---
+indicator-radius=130
+indicator-thickness=4
+
+# --- Charcoal Dark Forest Theme Colors ---
+line-color=141816
+ring-color=3D6B52
+inside-color=1B221E
+key-hl-color=88C096
+separator-color=00000000
+text-color=DCE4DF
+text-caps-lock-color=""
+
+# --- Verifying State ---
+line-ver-color=5A9374
+ring-ver-color=5A9374
+inside-ver-color=1B221E
+text-ver-color=A3D1B2
+
+# --- Wrong Password State ---
+ring-wrong-color=C85A53
+text-wrong-color=C85A53
+inside-wrong-color=1B221E
+line-wrong-color=141816
+
+# --- Clear / Backspace State ---
+inside-clear-color=1B221E
+text-clear-color=D4A359
+ring-clear-color=D4A359
+line-clear-color=D4A359
+bs-hl-color=D4A359
+
