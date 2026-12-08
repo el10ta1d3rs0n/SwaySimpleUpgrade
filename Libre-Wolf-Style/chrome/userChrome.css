@@ -1,0 +1,47 @@
+:root {
+  --forest-bg: #202923;
+  --forest-surface: #29362e;
+  --forest-hover: #34453a;
+  --forest-border: #46574a;
+  --forest-text: #e2e9df;
+  --forest-muted: #aab8aa;
+  --forest-accent: #9bbf8a;
+}
+
+/* Hide the tab bar and sidebar header */
+#TabsToolbar,
+#sidebar-box #sidebar-header {
+  display: none !important;
+}
+
+/* Main browser chrome */
+#navigator-toolbox,
+#nav-bar,
+#PersonalToolbar,
+#sidebar-box,
+#sidebar,
+#browser,
+#browser-panel {
+  background-color: var(--forest-bg) !important;
+  color: var(--forest-text) !important;
+}
+
+/* Address bar and search field */
+#urlbar-background,
+.searchbar-textbox {
+  background-color: var(--forest-surface) !important;
+  border: 1px solid var(--forest-border) !important;
+  color: var(--forest-text) !important;
+}
+
+/* Toolbar buttons */
+toolbar .toolbarbutton-1:hover,
+toolbar .toolbarbutton-1[open="true"] {
+  background-color: var(--forest-hover) !important;
+}
+
+/* Remove rounded corners */
+* {
+  border-radius: 0 !important;
+}
+
